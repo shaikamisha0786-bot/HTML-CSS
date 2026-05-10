@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h5>Registration form</h5>
+    <!----form----->
+    
+    <form action="/action.php">
+    <input type="text"  placeholder="username">
+    <br>
+    <br>
+    <input type="password"  placeholder="password">
+    </form>
+    <!-----label----->
+    <h5>select your class</h5>
+    <label for="101">
+<input type="radio" value="class XI" name="class" id="101">class XI
+</label>
+<br>
+<label for="102">
+    <input type="radio" value="class XII" name="class" id="102">class XII
+
+    <!---checbox:to ude multiple options-->
+    <h5>subjects</h5>
+    <label>
+
+        <label for="math">
+            <input type="checkbox" value="math" name="subject" id="101">math
+            </label>
+            <br>
+            <label for="english">
+                <input type="checkbox" value="english" name="subject" id="101">english
+        </label>
+        <br>
+        <label for="physics">
+            <input type="checkbox" value="physics name="subject" id="101">physics
+    </label>
+    <br>
+    <label for="biology">
+        <input type="checkbox" value="biology" name="subject" id="101">biology
+    </label>
+    <br>
+        <br>
+    <select name="city">
+        <option value="delhi">delhi</option>
+        <option value="mumbai">munbai</option>
+        <option value="pune">pune</option>
+        <option value="TS">TS</option>
+    </select>
+    <br>
+<br>
+<textarea name="feedback" id="101" placeholder="please give your feeback here" rows="5">feedback</textarea>
+<br>
+<input type="submit" value="submit">
+
+    </label>
+</label>
+</body>
+</html>
